@@ -1,0 +1,122 @@
+=========== AUTOMATED CLINICAL REPORT ===========
+
+Image: 000000.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000001.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000002.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000003.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000004.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000005.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000007.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000008.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000009.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000010.jpeg
+Prediction: AbdomenCT
+Confidence: 0.9999
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000011.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000012.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000014.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000015.jpeg
+Prediction: AbdomenCT
+Confidence: 0.9999
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000016.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000017.jpeg
+Prediction: AbdomenCT
+Confidence: 0.9999
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000018.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000019.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000021.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000022.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000023.jpeg
+Prediction: AbdomenCT
+Confidence: 0.9999
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000024.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000025.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
+Image: 000026.jpeg
+Prediction: AbdomenCT
+Confidence: 1.0
+Impression: Abdominal CT scan shows no acute abnormality detected.
+
